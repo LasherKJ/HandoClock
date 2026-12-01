@@ -65,7 +65,6 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4FEF5BE830A3C11A0009210F"
             BuildableName = "ClockWidgetExtension.appex"
-            BlueprintName = "ClockWidgetExtension"
             ReferencedContainer = "container:HandoClock.xcodeproj">
          </BuildableReference>
       </RemoteRunnable>

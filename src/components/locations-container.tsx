@@ -25,7 +25,7 @@ export function LocationsContainer() {
 
   useEffect(() => {
     console.log(useLocationStore.getState());
-  }, []);
+  }, [savedLocations]);
 
   return (
     <View style={styles.wrapper}>

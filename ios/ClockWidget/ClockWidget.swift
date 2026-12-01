@@ -8,13 +8,37 @@
 import WidgetKit
 import SwiftUI
 
+struct WidgetLocation: Codable, Identifiable {
+    let id: Int
+    let name: String
+    let timeZone: String
+    let color: Int
+    let enabled: Bool
+}
+
+struct WidgetPayload: Codable {
+    let locations: [WidgetLocation]
+    let showCurrentLocation: Bool
+}
+
 struct Provider: AppIntentTimelineProvider {
+    private let suiteName = "group.com.kevinlasher.handoclock"
+
+    private func loadWidgetPayload() -> WidgetPayload? {
+        guard
+            let defaults = UserDefaults(suiteName: suiteName),
+            let json = defaults.string(forKey: "widgetConfig"),
+            let data = json.data(using: .utf8)
+        else { return nil }
+        return try? JSONDecoder().decode(WidgetPayload.self, from: data)
+    }
+
     func placeholder(in context: Context) -> SimpleEntry {
-        SimpleEntry(date: Date(), configuration: ConfigurationAppIntent())
+        SimpleEntry(date: Date(), configuration: ConfigurationAppIntent(), payload: nil)
     }
 
     func snapshot(for configuration: ConfigurationAppIntent, in context: Context) async -> SimpleEntry {
-        SimpleEntry(date: Date(), configuration: configuration)
+        SimpleEntry(date: Date(), configuration: configuration, payload: loadWidgetPayload())
     }
     
     func timeline(for configuration: ConfigurationAppIntent, in context: Context) async -> Timeline<SimpleEntry> {
@@ -24,7 +48,7 @@ struct Provider: AppIntentTimelineProvider {
         let currentDate = Date()
         for hourOffset in 0 ..< 5 {
             let entryDate = Calendar.current.date(byAdding: .hour, value: hourOffset, to: currentDate)!
-            let entry = SimpleEntry(date: entryDate, configuration: configuration)
+            let entry = SimpleEntry(date: entryDate, configuration: configuration, payload: loadWidgetPayload())
             entries.append(entry)
         }
 
@@ -39,6 +63,7 @@ struct Provider: AppIntentTimelineProvider {
 struct SimpleEntry: TimelineEntry {
     let date: Date
     let configuration: ConfigurationAppIntent
+    let payload: WidgetPayload?
 }
 
 struct ClockWidgetEntryView : View {
@@ -46,11 +71,13 @@ struct ClockWidgetEntryView : View {
 
     var body: some View {
         VStack {
-            Text("Time:")
-            Text(entry.date, style: .time)
-
-            Text("Favorite Emoji:")
-            Text(entry.configuration.favoriteEmoji)
+          if entry.payload == nil {
+            Text("Press to open and add locations")
+          } else {
+            ForEach(entry.payload?.locations.filter { $0.enabled } ?? []) { location in
+                Text(location.name)
+            }
+          }
         }
     }
 }
@@ -62,7 +89,8 @@ struct ClockWidget: Widget {
         AppIntentConfiguration(kind: kind, intent: ConfigurationAppIntent.self, provider: Provider()) { entry in
             ClockWidgetEntryView(entry: entry)
                 .containerBackground(.fill.tertiary, for: .widget)
-        }
+            }
+        .supportedFamilies([.systemMedium])
     }
 }
 
@@ -80,9 +108,9 @@ extension ConfigurationAppIntent {
     }
 }
 
-#Preview(as: .systemSmall) {
+#Preview(as: .systemMedium) {
     ClockWidget()
 } timeline: {
-    SimpleEntry(date: .now, configuration: .smiley)
-    SimpleEntry(date: .now, configuration: .starEyes)
+    SimpleEntry(date: .now, configuration: .smiley, payload: nil)
+    SimpleEntry(date: .now, configuration: .starEyes, payload: nil)
 }
