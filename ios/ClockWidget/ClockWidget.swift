@@ -73,7 +73,8 @@ struct ClockWidgetEntryView : View {
       if let payload = entry.payload {
         ClockWidgetContent (
           date: entry.date,
-          locations: payload.locations.filter { $0.enabled }
+          locations: payload.locations.filter { $0.enabled },
+          showCurrentLocation: payload.showCurrentLocation
         )
       } else {
         Text("Press to open and add locations")
@@ -81,10 +82,35 @@ struct ClockWidgetEntryView : View {
     }
 }
 
+struct MinuteHand: View {
+  let date: Date
+  
+  private var angle: Double {
+    let minute = Calendar.current.component(.minute, from: date)
+    return Double(minute * 6)
+  }
+  
+  var body: some View {
+    GeometryReader { geo in
+      let size = min(geo.size.width, geo.size.height)
+      let length = size * 0.42
+      
+      Capsule()
+        .fill(.primary)
+        .frame(width: 2, height: length)
+        .offset(y: -length / 2)
+        .rotationEffect(.degrees(angle))
+        .frame(width: size, height: size)
+        .position(x: geo.size.width / 2, y: geo.size.height / 2)
+    }
+    .aspectRatio(1, contentMode: .fit)
+  }
+}
+
 struct HourHand: View {
   let date: Date
   let timeZone: TimeZone
-  var color: String
+  var color: String? = nil
   
   private var angle:Double {
     var calendar = Calendar.current
@@ -99,7 +125,7 @@ struct HourHand: View {
       let length = size * 0.3
       
       Capsule()
-        .fill(Color(hex: color))
+        .fill(color.map { Color(hex: $0) } ?? Color.primary)
         .frame(width: 3, height: length)
         .offset(y: -length / 2)
         .rotationEffect(.degrees(angle))
@@ -138,6 +164,7 @@ struct ClockFace: View {
 struct ClockWidgetContent: View {
   let date: Date
   let locations: [WidgetLocation]
+  let showCurrentLocation: Bool
   
   private func timeZone(for location: WidgetLocation) -> TimeZone {
     TimeZone(identifier: location.timeZone) ?? .current
@@ -167,6 +194,10 @@ struct ClockWidgetContent: View {
             color: handColors[location.color]
           )
         }
+        if showCurrentLocation {
+          HourHand(date: date, timeZone: .current)
+        }
+        MinuteHand(date: date)
       }
       VStack(alignment: .leading) {
         ForEach(locations) { location in
