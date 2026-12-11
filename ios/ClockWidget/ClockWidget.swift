@@ -70,16 +70,114 @@ struct ClockWidgetEntryView : View {
     var entry: Provider.Entry
 
     var body: some View {
-        VStack {
-          if entry.payload == nil {
-            Text("Press to open and add locations")
-          } else {
-            ForEach(entry.payload?.locations.filter { $0.enabled } ?? []) { location in
-                Text(location.name)
-            }
-          }
-        }
+      if let payload = entry.payload {
+        ClockWidgetContent (
+          date: entry.date,
+          locations: payload.locations.filter { $0.enabled }
+        )
+      } else {
+        Text("Press to open and add locations")
+      }
     }
+}
+
+struct HourHand: View {
+  let date: Date
+  let timeZone: TimeZone
+  var color: String
+  
+  private var angle:Double {
+    var calendar = Calendar.current
+    calendar.timeZone = timeZone
+    let time = calendar.dateComponents([.hour, .minute], from: date)
+    return Double ((time.hour ?? 0) % 12) * 30 + Double(time.minute ?? 0) * 0.5
+  }
+  
+  var body: some View {
+    GeometryReader { geo in
+      let size = min(geo.size.width, geo.size.height)
+      let length = size * 0.3
+      
+      Capsule()
+        .fill(Color(hex: color))
+        .frame(width: 3, height: length)
+        .offset(y: -length / 2)
+        .rotationEffect(.degrees(angle))
+        .frame(width: size, height: size)
+        .position(x: geo.size.width / 2, y:geo.size.height / 2)
+      }
+      .aspectRatio(1, contentMode: .fit)
+  }
+}
+
+struct ClockFace: View {
+  var body: some View {
+    GeometryReader { geo in
+      let size = min(geo.size.width, geo.size.height)
+      
+      ZStack {
+        Circle()
+          .stroke(lineWidth: 2)
+        ForEach(0..<12) { i in
+          let isMajor = i % 3 == 0
+          let tickHeight = size * (isMajor ? 0.10 : 0.06)
+          
+          Capsule()
+            .frame (width: isMajor ? 2.5 : 1, height: tickHeight)
+            .offset(y: -size / 2 + tickHeight / 2 + 4)
+            .rotationEffect(.degrees(Double(i) * 30))
+        }
+      }
+      .frame(width: size, height: size)
+      .position(x: geo.size.width / 2, y: geo.size.height / 2)
+    }
+    .aspectRatio(1, contentMode: .fit)
+  }
+}
+
+struct ClockWidgetContent: View {
+  let date: Date
+  let locations: [WidgetLocation]
+  
+  private func timeZone(for location: WidgetLocation) -> TimeZone {
+    TimeZone(identifier: location.timeZone) ?? .current
+  }
+  private let handColors: [String] = [  "#E63946", // Red
+  "#F77F00", // Orange
+  "#F2C14E", // Gold
+  "#2A9D8F", // Teal
+  "#00A896", // Emerald
+  "#2D7DD2", // Blue
+  "#4361EE", // Indigo
+  "#7209B7", // Purple
+  "#B5179E", // Magenta
+  "#D62828", // Crimson
+  "#6A994E", // Green
+  "#9C6644", // Brown
+];
+  
+  var body: some View {
+    HStack(spacing: 12) {
+      ZStack {
+        ClockFace()
+        ForEach(Array(locations.enumerated()), id: \.element.id) { index, location in
+          HourHand(
+            date: date,
+            timeZone: timeZone(for: location),
+            color: handColors[location.color]
+          )
+        }
+      }
+      VStack(alignment: .leading) {
+        ForEach(locations) { location in
+          Text("\(location.name)")
+            .font(.caption)
+            .lineLimit(1)
+        }
+      }
+      .frame(maxWidth: .infinity, alignment: .leading)
+    }
+  }
 }
 
 struct ClockWidget: Widget {

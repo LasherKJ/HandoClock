@@ -11,3 +11,6 @@ export const ColorArray = [  "#E63946", // Red
   "#6A994E", // Green
   "#9C6644", // Brown
 ];
+
+//NOTE: the array is duplicated in ClockWidget.Swift and ColorArray.ts, if you change it here, make sure to change it there as well.
+// this note will remain until I link both consts to one source of truth
