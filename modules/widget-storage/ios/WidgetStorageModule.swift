@@ -7,7 +7,7 @@ public class WidgetStorageModule: Module {
 
     AsyncFunction("save") { (config: String) in
       let defaults = UserDefaults(
-        suiteName: "group.com.yourcompany.yourapp"
+        suiteName: "group.com.kevinlasher.handoclock"
       )
 
       defaults?.set(config, forKey: "widgetConfig")
@@ -15,7 +15,7 @@ public class WidgetStorageModule: Module {
 
     AsyncFunction("load") {
       let defaults = UserDefaults(
-        suiteName: "group.com.yourcompany.yourapp"
+        suiteName: "group.com.kevinlasher.handoclock"
       )
 
       return defaults?.string(forKey: "widgetConfig") ?? ""
