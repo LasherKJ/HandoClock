@@ -1,23 +1,17 @@
 PODS:
-  - boost (1.84.0):
-    - ReactNativeDependencies
-  - DoubleConversion (1.1.6):
-    - ReactNativeDependencies
-  - EXConstants (58.0.10):
+  - EXConstants (57.0.25):
     - ExpoModulesCore
-  - EXJSONUtils (58.0.1)
-  - EXManifests (58.0.1):
+  - EXJSONUtils (57.0.2)
+  - EXManifests (57.0.2):
     - ExpoModulesCore
-  - Expo (58.0.7):
+  - Expo (57.0.34):
     - ExpoModulesCore
     - ExpoModulesJSI
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -32,17 +26,19 @@ PODS:
     - React-utils
     - ReactAppDependencyProvider
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - expo-dev-client (58.0.12):
+  - expo-dev-client (57.0.22):
     - EXManifests
     - expo-dev-launcher
     - expo-dev-menu
     - expo-dev-menu-interface
     - EXUpdatesInterface
-  - expo-dev-launcher (58.0.12):
+  - expo-dev-launcher (57.0.23):
     - EXManifests
+    - expo-dev-launcher/Main (= 57.0.23)
     - expo-dev-menu
     - expo-dev-menu-interface
     - ExpoModulesCore
@@ -50,10 +46,8 @@ PODS:
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -69,18 +63,78 @@ PODS:
     - React-utils
     - ReactAppDependencyProvider
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - expo-dev-menu (58.0.11):
-    - expo-dev-menu/Main (= 58.0.11)
+  - expo-dev-launcher/Main (57.0.23):
+    - EXManifests
+    - expo-dev-launcher/Unsafe
+    - expo-dev-menu
+    - expo-dev-menu-interface
+    - ExpoModulesCore
+    - EXUpdatesInterface
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-jsinspector
+    - React-NativeModulesApple
+    - React-RCTAppDelegate
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactAppDependencyProvider
+    - ReactCodegen
+    - ReactCommon/turbomodule/bridging
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
+  - expo-dev-launcher/Unsafe (57.0.23):
+    - EXManifests
+    - expo-dev-menu
+    - expo-dev-menu-interface
+    - ExpoModulesCore
+    - EXUpdatesInterface
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
+    - React-Core-prebuilt
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-jsinspector
+    - React-NativeModulesApple
+    - React-RCTAppDelegate
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactAppDependencyProvider
+    - ReactCodegen
+    - ReactCommon/turbomodule/bridging
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
+  - expo-dev-menu (57.0.22):
+    - expo-dev-menu/Main (= 57.0.22)
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
+    - React-Core-prebuilt
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -93,21 +147,20 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - expo-dev-menu-interface (58.0.1)
-  - expo-dev-menu/Main (58.0.11):
+  - expo-dev-menu-interface (57.0.0)
+  - expo-dev-menu/Main (57.0.22):
     - EXManifests
     - expo-dev-menu-interface
     - ExpoModulesCore
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -121,38 +174,37 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - ExpoAsset (58.0.13):
+  - ExpoAsset (57.0.22):
     - ExpoModulesCore
-  - ExpoDevice (58.0.5):
+  - ExpoDevice (57.0.2):
     - ExpoModulesCore
-  - ExpoDomWebView (58.0.2):
+  - ExpoDomWebView (57.0.1):
     - ExpoModulesCore
-  - ExpoFileSystem (58.0.8):
+  - ExpoFileSystem (57.0.7):
     - ExpoModulesCore
-  - ExpoFont (58.0.7):
+  - ExpoFont (57.0.4):
     - ExpoModulesCore
-  - ExpoGlassEffect (58.0.3):
+  - ExpoGlassEffect (57.0.5):
     - ExpoModulesCore
-  - ExpoImage (58.0.13):
+  - ExpoImage (57.0.5):
     - ExpoModulesCore
-  - ExpoKeepAwake (58.0.3):
+  - ExpoKeepAwake (57.0.2):
     - ExpoModulesCore
-  - ExpoLinking (58.0.11):
+  - ExpoLinking (57.0.14):
     - ExpoModulesCore
-  - ExpoLogBox (58.0.12):
+  - ExpoLogBox (57.0.5):
     - React-Core
-  - ExpoModulesCore (58.0.15):
+  - ExpoModulesCore (57.0.26):
     - ExpoModulesJSI
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -166,167 +218,372 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - ExpoModulesJSI (58.0.10):
+  - ExpoModulesJSI (57.1.3):
     - React-Core
     - ReactCommon
-  - ExpoModulesWorklets (58.0.15):
+  - ExpoModulesWorklets (57.0.26):
     - ExpoModulesCore
     - ExpoModulesJSI
-  - ExpoModulesWorkletsAdapter (58.0.15):
+  - ExpoModulesWorkletsAdapter (57.0.26):
     - ExpoModulesCore
     - ExpoModulesJSI
     - ExpoModulesWorklets
     - RNWorklets
-  - ExpoRouter (58.0.17):
+  - ExpoRouter (57.0.32):
     - ExpoModulesCore
     - RNScreens
-  - ExpoSplashScreen (58.0.7):
+  - ExpoSplashScreen (57.0.12):
     - ExpoModulesCore
-  - ExpoSymbols (58.0.4):
+  - ExpoSymbols (57.0.3):
     - ExpoModulesCore
-  - ExpoSystemUI (58.0.5):
+  - ExpoSystemUI (57.0.4):
     - ExpoModulesCore
-  - ExpoUI (58.0.15):
+  - ExpoUI (57.0.26):
     - ExpoModulesCore
     - ExpoModulesWorklets
     - React-RCTFabric
-  - ExpoWebBrowser (58.0.6):
+  - ExpoWebBrowser (57.0.3):
     - ExpoModulesCore
-  - EXUpdatesInterface (58.0.1):
+  - EXUpdatesInterface (57.0.2):
     - ExpoModulesCore
-  - fast_float (8.0.0):
-    - ReactNativeDependencies
-  - FBLazyVector (0.88.0-rc.4):
-    - React-Core-prebuilt
-  - fmt (12.1.0):
-    - ReactNativeDependencies
-  - glog (0.3.5):
-    - ReactNativeDependencies
-  - hermes-engine (260318099.0.4):
-    - hermes-engine/Pre-built (= 260318099.0.4)
-  - hermes-engine/Pre-built (260318099.0.4)
-  - RCT-Folly (2024.11.18.00):
-    - RCT-Folly/Default (= 2024.11.18.00)
-    - ReactNativeDependencies
-  - RCT-Folly/Default (2024.11.18.00):
-    - ReactNativeDependencies
-  - RCTDeprecation (0.88.0-rc.4):
-    - React-Core-prebuilt
-  - RCTRequired (0.88.0-rc.4):
-    - React-Core-prebuilt
-  - RCTSwiftUI (0.88.0-rc.4)
-  - RCTSwiftUIWrapper (0.88.0-rc.4):
+  - FBLazyVector (0.86.3)
+  - hermes-engine (250829098.0.17):
+    - hermes-engine/Pre-built (= 250829098.0.17)
+  - hermes-engine/Pre-built (250829098.0.17)
+  - RCTDeprecation (0.86.3)
+  - RCTRequired (0.86.3)
+  - RCTSwiftUI (0.86.3)
+  - RCTSwiftUIWrapper (0.86.3):
     - RCTSwiftUI
-  - RCTTypeSafety (0.88.0-rc.4):
-    - FBLazyVector (= 0.88.0-rc.4)
-    - RCTRequired (= 0.88.0-rc.4)
-    - React-Core (= 0.88.0-rc.4)
-  - React (0.88.0-rc.4):
-    - React-Core (= 0.88.0-rc.4)
-    - React-Core/DevSupport (= 0.88.0-rc.4)
-    - React-Core/RCTWebSocket (= 0.88.0-rc.4)
-    - React-RCTActionSheet (= 0.88.0-rc.4)
-    - React-RCTAnimation (= 0.88.0-rc.4)
-    - React-RCTBlob (= 0.88.0-rc.4)
-    - React-RCTImage (= 0.88.0-rc.4)
-    - React-RCTLinking (= 0.88.0-rc.4)
-    - React-RCTNetwork (= 0.88.0-rc.4)
-    - React-RCTSettings (= 0.88.0-rc.4)
-    - React-RCTText (= 0.88.0-rc.4)
-    - React-RCTVibration (= 0.88.0-rc.4)
-  - React-bridging (0.88.0-rc.4):
-    - React-callinvoker
+  - RCTTypeSafety (0.86.3):
+    - FBLazyVector (= 0.86.3)
+    - RCTRequired (= 0.86.3)
+    - React-Core (= 0.86.3)
+  - React (0.86.3):
+    - React-Core (= 0.86.3)
+    - React-Core/DevSupport (= 0.86.3)
+    - React-Core/RCTWebSocket (= 0.86.3)
+    - React-RCTActionSheet (= 0.86.3)
+    - React-RCTAnimation (= 0.86.3)
+    - React-RCTBlob (= 0.86.3)
+    - React-RCTImage (= 0.86.3)
+    - React-RCTLinking (= 0.86.3)
+    - React-RCTNetwork (= 0.86.3)
+    - React-RCTSettings (= 0.86.3)
+    - React-RCTText (= 0.86.3)
+    - React-RCTVibration (= 0.86.3)
+  - React-callinvoker (0.86.3)
+  - React-Core (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
+    - React-Core/Default (= 0.86.3)
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
     - React-jsi
-    - React-timing
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
     - ReactNativeDependencies
-  - React-callinvoker (0.88.0-rc.4):
-    - React-callinvoker/callinvokerUmbrella (= 0.88.0-rc.4)
-    - React-cxxstableapi
-  - React-callinvoker/callinvokerUmbrella (0.88.0-rc.4):
-    - React-cxxstableapi
-  - React-Core (0.88.0-rc.4):
-    - React-Core-prebuilt
-    - React-Core/Default (= 0.88.0-rc.4)
-  - React-Core-prebuilt (0.88.0-rc.4):
+    - Yoga
+  - React-Core-prebuilt (0.86.3):
     - ReactNativeDependencies
-  - React-Core/CoreModulesHeaders (0.88.0-rc.4):
+  - React-Core/CoreModulesHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/Default (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/Default (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/DevSupport (0.88.0-rc.4):
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/DevSupport (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTActionSheetHeaders (0.88.0-rc.4):
+    - React-Core/Default (= 0.86.3)
+    - React-Core/RCTWebSocket (= 0.86.3)
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTActionSheetHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTAnimationHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTAnimationHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTBlobHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTBlobHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTImageHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTImageHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTLinkingHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTLinkingHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTNetworkHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTNetworkHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTSettingsHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTSettingsHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTTextHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTTextHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTVibrationHeaders (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTVibrationHeaders (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-Core/RCTWebSocket (0.88.0-rc.4):
+    - React-Core/Default
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-Core/RCTWebSocket (0.86.3):
+    - hermes-engine
+    - RCTDeprecation
     - React-Core-prebuilt
-  - React-CoreModules (0.88.0-rc.4):
-    - RCTTypeSafety (= 0.88.0-rc.4)
+    - React-Core/Default (= 0.86.3)
+    - React-cxxreact
+    - React-featureflags
+    - React-hermes
+    - React-jsi
+    - React-jsiexecutor
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsitooling
+    - React-perflogger
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-CoreModules (0.86.3):
+    - RCTTypeSafety (= 0.86.3)
     - React-Core-prebuilt
-    - React-Core/CoreModulesHeaders (= 0.88.0-rc.4)
+    - React-Core/CoreModulesHeaders (= 0.86.3)
     - React-debug
     - React-featureflags
-    - React-jsi (= 0.88.0-rc.4)
+    - React-jsi (= 0.86.3)
     - React-jsinspector
     - React-jsinspectorcdp
     - React-jsinspectortracing
     - React-NativeModulesApple
-    - React-networking
     - React-RCTBlob
     - React-RCTFBReactNativeSpec
-    - React-RCTImage (= 0.88.0-rc.4)
+    - React-RCTImage (= 0.86.3)
     - React-runtimeexecutor
     - React-utils
     - ReactCommon
     - ReactNativeDependencies
-  - React-cxxreact (0.88.0-rc.4):
+  - React-cxxreact (0.86.3):
     - hermes-engine
-    - React-callinvoker (= 0.88.0-rc.4)
+    - React-callinvoker (= 0.86.3)
     - React-Core-prebuilt
-    - React-debug (= 0.88.0-rc.4)
-    - React-jserrorhandler (= 0.88.0-rc.4)
-    - React-jsi (= 0.88.0-rc.4)
+    - React-debug (= 0.86.3)
+    - React-jsi (= 0.86.3)
     - React-jsinspector
     - React-jsinspectorcdp
     - React-jsinspectortracing
-    - React-logger (= 0.88.0-rc.4)
-    - React-perflogger (= 0.88.0-rc.4)
+    - React-logger (= 0.86.3)
+    - React-perflogger (= 0.86.3)
     - React-runtimeexecutor
-    - React-timing (= 0.88.0-rc.4)
+    - React-timing (= 0.86.3)
     - React-utils
     - ReactNativeDependencies
-  - React-cxxstableapi (0.88.0-rc.4)
-  - React-debug (0.88.0-rc.4):
-    - React-cxxstableapi
-    - React-debug/debugUmbrella (= 0.88.0-rc.4)
-    - React-debug/redbox (= 0.88.0-rc.4)
-  - React-debug/debugUmbrella (0.88.0-rc.4):
-    - React-cxxstableapi
-  - React-debug/redbox (0.88.0-rc.4):
-    - React-cxxstableapi
-  - React-defaultsnativemodule (0.88.0-rc.4):
+  - React-debug (0.86.3):
+    - React-debug/redbox (= 0.86.3)
+  - React-debug/redbox (0.86.3)
+  - React-defaultsnativemodule (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-domnativemodule
     - React-Fabric/animated
     - React-featureflags
@@ -338,16 +595,13 @@ PODS:
     - React-microtasksnativemodule
     - React-mutationobservernativemodule
     - React-RCTFBReactNativeSpec
-    - React-resizeobservernativemodule
     - React-viewtransitionnativemodule
     - React-webperformancenativemodule
     - ReactNativeDependencies
     - Yoga
-  - React-domnativemodule (0.88.0-rc.4):
+  - React-domnativemodule (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-Fabric
     - React-Fabric/bridging
     - React-FabricComponents
@@ -359,35 +613,33 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-Fabric (0.88.0-rc.4):
+  - React-Fabric (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
-    - React-Fabric/animated (= 0.88.0-rc.4)
-    - React-Fabric/animationbackend (= 0.88.0-rc.4)
-    - React-Fabric/animations (= 0.88.0-rc.4)
-    - React-Fabric/attributedstring (= 0.88.0-rc.4)
-    - React-Fabric/bridging (= 0.88.0-rc.4)
-    - React-Fabric/componentregistry (= 0.88.0-rc.4)
-    - React-Fabric/componentregistrynative (= 0.88.0-rc.4)
-    - React-Fabric/components (= 0.88.0-rc.4)
-    - React-Fabric/consistency (= 0.88.0-rc.4)
-    - React-Fabric/core (= 0.88.0-rc.4)
-    - React-Fabric/dom (= 0.88.0-rc.4)
-    - React-Fabric/imagemanager (= 0.88.0-rc.4)
-    - React-Fabric/leakchecker (= 0.88.0-rc.4)
-    - React-Fabric/mounting (= 0.88.0-rc.4)
-    - React-Fabric/observers (= 0.88.0-rc.4)
-    - React-Fabric/scheduler (= 0.88.0-rc.4)
-    - React-Fabric/telemetry (= 0.88.0-rc.4)
-    - React-Fabric/uimanager (= 0.88.0-rc.4)
-    - React-Fabric/viewtransition (= 0.88.0-rc.4)
+    - React-Fabric/animated (= 0.86.3)
+    - React-Fabric/animationbackend (= 0.86.3)
+    - React-Fabric/animations (= 0.86.3)
+    - React-Fabric/attributedstring (= 0.86.3)
+    - React-Fabric/bridging (= 0.86.3)
+    - React-Fabric/componentregistry (= 0.86.3)
+    - React-Fabric/componentregistrynative (= 0.86.3)
+    - React-Fabric/components (= 0.86.3)
+    - React-Fabric/consistency (= 0.86.3)
+    - React-Fabric/core (= 0.86.3)
+    - React-Fabric/dom (= 0.86.3)
+    - React-Fabric/imagemanager (= 0.86.3)
+    - React-Fabric/leakchecker (= 0.86.3)
+    - React-Fabric/mounting (= 0.86.3)
+    - React-Fabric/observers (= 0.86.3)
+    - React-Fabric/scheduler (= 0.86.3)
+    - React-Fabric/telemetry (= 0.86.3)
+    - React-Fabric/uimanager (= 0.86.3)
+    - React-Fabric/viewtransition (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -399,15 +651,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/animated (0.88.0-rc.4):
+  - React-Fabric/animated (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric/animationbackend
     - React-featureflags
@@ -421,15 +671,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/animationbackend (0.88.0-rc.4):
+  - React-Fabric/animationbackend (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -442,15 +690,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/animations (0.88.0-rc.4):
+  - React-Fabric/animations (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -463,15 +709,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/attributedstring (0.88.0-rc.4):
+  - React-Fabric/attributedstring (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -484,15 +728,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/bridging (0.88.0-rc.4):
+  - React-Fabric/bridging (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -505,15 +747,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/componentregistry (0.88.0-rc.4):
+  - React-Fabric/componentregistry (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -526,15 +766,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/componentregistrynative (0.88.0-rc.4):
+  - React-Fabric/componentregistrynative (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -547,21 +785,18 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/components (0.88.0-rc.4):
+  - React-Fabric/components (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
-    - React-Fabric/components/legacyviewmanagerinterop (= 0.88.0-rc.4)
-    - React-Fabric/components/root (= 0.88.0-rc.4)
-    - React-Fabric/components/scrollview (= 0.88.0-rc.4)
-    - React-Fabric/components/view (= 0.88.0-rc.4)
-    - React-Fabric/components/viewUmbrella (= 0.88.0-rc.4)
+    - React-Fabric/components/legacyviewmanagerinterop (= 0.86.3)
+    - React-Fabric/components/root (= 0.86.3)
+    - React-Fabric/components/scrollview (= 0.86.3)
+    - React-Fabric/components/view (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -573,15 +808,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/components/legacyviewmanagerinterop (0.88.0-rc.4):
+  - React-Fabric/components/legacyviewmanagerinterop (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -594,15 +827,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/components/root (0.88.0-rc.4):
+  - React-Fabric/components/root (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -615,15 +846,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/components/scrollview (0.88.0-rc.4):
+  - React-Fabric/components/scrollview (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -636,15 +865,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/components/view (0.88.0-rc.4):
+  - React-Fabric/components/view (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -659,15 +886,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-Fabric/components/viewUmbrella (0.88.0-rc.4):
+  - React-Fabric/consistency (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -680,15 +905,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/consistency (0.88.0-rc.4):
+  - React-Fabric/core (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -701,15 +924,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/core (0.88.0-rc.4):
+  - React-Fabric/dom (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -722,15 +943,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/dom (0.88.0-rc.4):
+  - React-Fabric/imagemanager (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -743,15 +962,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/imagemanager (0.88.0-rc.4):
+  - React-Fabric/leakchecker (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -764,36 +981,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/leakchecker (0.88.0-rc.4):
+  - React-Fabric/mounting (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
-    - React-debug
-    - React-featureflags
-    - React-graphics
-    - React-jsi
-    - React-jsiexecutor
-    - React-logger
-    - React-rendererdebug
-    - React-runtimeexecutor
-    - React-runtimescheduler
-    - React-utils
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-  - React-Fabric/mounting (0.88.0-rc.4):
-    - hermes-engine
-    - RCTRequired
-    - RCTTypeSafety
-    - React-bridging
-    - React-Core
-    - React-Core-prebuilt
-    - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -807,20 +1001,17 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/observers (0.88.0-rc.4):
+  - React-Fabric/observers (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
-    - React-Fabric/observers/events (= 0.88.0-rc.4)
-    - React-Fabric/observers/intersection (= 0.88.0-rc.4)
-    - React-Fabric/observers/mutation (= 0.88.0-rc.4)
-    - React-Fabric/observers/resize (= 0.88.0-rc.4)
+    - React-Fabric/observers/events (= 0.86.3)
+    - React-Fabric/observers/intersection (= 0.86.3)
+    - React-Fabric/observers/mutation (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -832,15 +1023,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/observers/events (0.88.0-rc.4):
+  - React-Fabric/observers/events (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -853,15 +1042,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/observers/intersection (0.88.0-rc.4):
+  - React-Fabric/observers/intersection (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -874,15 +1061,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/observers/mutation (0.88.0-rc.4):
+  - React-Fabric/observers/mutation (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -895,36 +1080,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/observers/resize (0.88.0-rc.4):
+  - React-Fabric/scheduler (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
-    - React-debug
-    - React-featureflags
-    - React-graphics
-    - React-jsi
-    - React-jsiexecutor
-    - React-logger
-    - React-rendererdebug
-    - React-runtimeexecutor
-    - React-runtimescheduler
-    - React-utils
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-  - React-Fabric/scheduler (0.88.0-rc.4):
-    - hermes-engine
-    - RCTRequired
-    - RCTTypeSafety
-    - React-bridging
-    - React-Core
-    - React-Core-prebuilt
-    - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric/animationbackend
     - React-Fabric/observers/events
@@ -942,15 +1104,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/telemetry (0.88.0-rc.4):
+  - React-Fabric/telemetry (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -963,17 +1123,15 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/uimanager (0.88.0-rc.4):
+  - React-Fabric/uimanager (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
-    - React-Fabric/uimanager/consistency (= 0.88.0-rc.4)
+    - React-Fabric/uimanager/consistency (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -986,15 +1144,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/uimanager/consistency (0.88.0-rc.4):
+  - React-Fabric/uimanager/consistency (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -1008,15 +1164,13 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-Fabric/viewtransition (0.88.0-rc.4):
+  - React-Fabric/viewtransition (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
     - React-graphics
@@ -1029,18 +1183,17 @@ PODS:
     - React-utils
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-FabricComponents (0.88.0-rc.4):
+  - React-FabricComponents (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
-    - React-FabricComponents/components (= 0.88.0-rc.4)
-    - React-FabricComponents/textlayoutmanager (= 0.88.0-rc.4)
+    - React-FabricComponents/components (= 0.86.3)
+    - React-FabricComponents/textlayoutmanager (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -1053,26 +1206,26 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components (0.88.0-rc.4):
+  - React-FabricComponents/components (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
-    - React-FabricComponents/components/inputaccessory (= 0.88.0-rc.4)
-    - React-FabricComponents/components/iostextinput (= 0.88.0-rc.4)
-    - React-FabricComponents/components/modal (= 0.88.0-rc.4)
-    - React-FabricComponents/components/rncore (= 0.88.0-rc.4)
-    - React-FabricComponents/components/safeareaview (= 0.88.0-rc.4)
-    - React-FabricComponents/components/switch (= 0.88.0-rc.4)
-    - React-FabricComponents/components/text (= 0.88.0-rc.4)
-    - React-FabricComponents/components/textinput (= 0.88.0-rc.4)
-    - React-FabricComponents/components/unimplementedview (= 0.88.0-rc.4)
-    - React-FabricComponents/components/virtualview (= 0.88.0-rc.4)
+    - React-FabricComponents/components/inputaccessory (= 0.86.3)
+    - React-FabricComponents/components/iostextinput (= 0.86.3)
+    - React-FabricComponents/components/modal (= 0.86.3)
+    - React-FabricComponents/components/rncore (= 0.86.3)
+    - React-FabricComponents/components/safeareaview (= 0.86.3)
+    - React-FabricComponents/components/scrollview (= 0.86.3)
+    - React-FabricComponents/components/switch (= 0.86.3)
+    - React-FabricComponents/components/text (= 0.86.3)
+    - React-FabricComponents/components/textinput (= 0.86.3)
+    - React-FabricComponents/components/unimplementedview (= 0.86.3)
+    - React-FabricComponents/components/virtualview (= 0.86.3)
     - React-featureflags
     - React-graphics
     - React-jsi
@@ -1085,36 +1238,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/inputaccessory (0.88.0-rc.4):
+  - React-FabricComponents/components/inputaccessory (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
-    - React-debug
-    - React-Fabric
-    - React-featureflags
-    - React-graphics
-    - React-jsi
-    - React-jsiexecutor
-    - React-logger
-    - React-RCTFBReactNativeSpec
-    - React-rendererdebug
-    - React-runtimescheduler
-    - React-utils
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-    - Yoga
-  - React-FabricComponents/components/iostextinput (0.88.0-rc.4):
-    - hermes-engine
-    - RCTRequired
-    - RCTTypeSafety
-    - React-Core
-    - React-Core-prebuilt
-    - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1129,14 +1259,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/modal (0.88.0-rc.4):
+  - React-FabricComponents/components/iostextinput (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1151,14 +1280,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/rncore (0.88.0-rc.4):
+  - React-FabricComponents/components/modal (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1173,14 +1301,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/safeareaview (0.88.0-rc.4):
+  - React-FabricComponents/components/rncore (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1195,14 +1322,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/switch (0.88.0-rc.4):
+  - React-FabricComponents/components/safeareaview (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1217,14 +1343,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/text (0.88.0-rc.4):
+  - React-FabricComponents/components/scrollview (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1239,14 +1364,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/textinput (0.88.0-rc.4):
+  - React-FabricComponents/components/switch (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1261,14 +1385,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/unimplementedview (0.88.0-rc.4):
+  - React-FabricComponents/components/text (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1283,14 +1406,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/components/virtualview (0.88.0-rc.4):
+  - React-FabricComponents/components/textinput (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1305,14 +1427,13 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricComponents/textlayoutmanager (0.88.0-rc.4):
+  - React-FabricComponents/components/unimplementedview (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
     - React-Core
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1327,44 +1448,78 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-FabricImage (0.88.0-rc.4):
+  - React-FabricComponents/components/virtualview (0.86.3):
     - hermes-engine
-    - RCTRequired (= 0.88.0-rc.4)
-    - RCTTypeSafety (= 0.88.0-rc.4)
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
+    - React-cxxreact
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-jsi
+    - React-jsiexecutor
+    - React-logger
+    - React-RCTFBReactNativeSpec
+    - React-rendererdebug
+    - React-runtimescheduler
+    - React-utils
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
+  - React-FabricComponents/textlayoutmanager (0.86.3):
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Core
+    - React-Core-prebuilt
+    - React-cxxreact
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-jsi
+    - React-jsiexecutor
+    - React-logger
+    - React-RCTFBReactNativeSpec
+    - React-rendererdebug
+    - React-runtimescheduler
+    - React-utils
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
+  - React-FabricImage (0.86.3):
+    - hermes-engine
+    - RCTRequired (= 0.86.3)
+    - RCTTypeSafety (= 0.86.3)
+    - React-Core-prebuilt
     - React-Fabric
     - React-featureflags
     - React-graphics
     - React-ImageManager
     - React-jsi
-    - React-jsiexecutor (= 0.88.0-rc.4)
+    - React-jsiexecutor (= 0.86.3)
     - React-logger
     - React-rendererdebug
     - React-utils
     - ReactCommon
     - ReactNativeDependencies
     - Yoga
-  - React-featureflags (0.88.0-rc.4):
+  - React-featureflags (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
-    - React-featureflags/featureflagsUmbrella (= 0.88.0-rc.4)
     - ReactNativeDependencies
-  - React-featureflags/featureflagsUmbrella (0.88.0-rc.4):
-    - React-Core-prebuilt
-    - React-cxxstableapi
-    - ReactNativeDependencies
-  - React-featureflagsnativemodule (0.88.0-rc.4):
+  - React-featureflagsnativemodule (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-featureflags
     - React-jsi
     - React-jsiexecutor
     - React-RCTFBReactNativeSpec
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-graphics (0.88.0-rc.4):
+  - React-graphics (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-featureflags
@@ -1373,26 +1528,23 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactNativeDependencies
-  - React-hermes (0.88.0-rc.4):
+  - React-hermes (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxreact (= 0.88.0-rc.4)
-    - React-cxxstableapi
+    - React-cxxreact (= 0.86.3)
     - React-jsi
-    - React-jsiexecutor (= 0.88.0-rc.4)
+    - React-jsiexecutor (= 0.86.3)
     - React-jsinspector
     - React-jsinspectorcdp
     - React-jsinspectortracing
     - React-jsitooling
     - React-oscompat
-    - React-perflogger (= 0.88.0-rc.4)
+    - React-perflogger (= 0.86.3)
     - React-runtimeexecutor
     - ReactNativeDependencies
-  - React-idlecallbacksnativemodule (0.88.0-rc.4):
+  - React-idlecallbacksnativemodule (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsi
     - React-jsiexecutor
     - React-RCTFBReactNativeSpec
@@ -1400,22 +1552,19 @@ PODS:
     - React-runtimescheduler
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-ImageManager (0.88.0-rc.4):
+  - React-ImageManager (0.86.3):
     - React-Core-prebuilt
     - React-Core/Default
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-graphics
     - React-rendererdebug
     - React-utils
     - ReactNativeDependencies
-  - React-intersectionobservernativemodule (0.88.0-rc.4):
+  - React-intersectionobservernativemodule (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-Fabric
     - React-Fabric/bridging
     - React-graphics
@@ -1427,24 +1576,23 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-jserrorhandler (0.88.0-rc.4):
-    - hermes-engine
-    - React-bridging
-    - React-Core-prebuilt
-    - React-cxxstableapi
-    - React-debug
-    - React-featureflags
-    - React-jsi
-    - ReactNativeDependencies
-  - React-jsi (0.88.0-rc.4):
-    - hermes-engine
-    - React-Core-prebuilt
-    - ReactNativeDependencies
-  - React-jsiexecutor (0.88.0-rc.4):
+  - React-jserrorhandler (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
+    - React-debug
+    - React-featureflags
+    - React-jsi
+    - ReactCommon/turbomodule/bridging
+    - ReactNativeDependencies
+  - React-jsi (0.86.3):
+    - hermes-engine
+    - React-Core-prebuilt
+    - ReactNativeDependencies
+  - React-jsiexecutor (0.86.3):
+    - hermes-engine
+    - React-Core-prebuilt
+    - React-cxxreact
     - React-debug
     - React-jserrorhandler
     - React-jsi
@@ -1456,7 +1604,7 @@ PODS:
     - React-runtimeexecutor
     - React-utils
     - ReactNativeDependencies
-  - React-jsinspector (0.88.0-rc.4):
+  - React-jsinspector (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-featureflags
@@ -1465,73 +1613,59 @@ PODS:
     - React-jsinspectornetwork
     - React-jsinspectortracing
     - React-oscompat
-    - React-perflogger (= 0.88.0-rc.4)
+    - React-perflogger (= 0.86.3)
     - React-runtimeexecutor
     - React-utils
     - ReactNativeDependencies
-  - React-jsinspectorcdp (0.88.0-rc.4):
+  - React-jsinspectorcdp (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
     - ReactNativeDependencies
-  - React-jsinspectornetwork (0.88.0-rc.4):
+  - React-jsinspectornetwork (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsinspectorcdp
     - ReactNativeDependencies
-  - React-jsinspectortracing (0.88.0-rc.4):
+  - React-jsinspectortracing (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsi
     - React-jsinspectornetwork
     - React-oscompat
     - React-timing
     - React-utils
     - ReactNativeDependencies
-  - React-jsitooling (0.88.0-rc.4):
+  - React-jsitooling (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxreact (= 0.88.0-rc.4)
-    - React-cxxstableapi
+    - React-cxxreact (= 0.86.3)
     - React-debug
-    - React-jsi (= 0.88.0-rc.4)
+    - React-jsi (= 0.86.3)
     - React-jsinspector
     - React-jsinspectorcdp
     - React-jsinspectortracing
     - React-runtimeexecutor
     - React-utils
     - ReactNativeDependencies
-  - React-jsitracing (0.88.0-rc.4):
+  - React-jsitracing (0.86.3):
     - React-jsi
-  - React-logger (0.88.0-rc.4):
+  - React-logger (0.86.3):
     - React-Core-prebuilt
     - ReactNativeDependencies
-  - React-Mapbuffer (0.88.0-rc.4):
+  - React-Mapbuffer (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
-    - React-debug
-    - React-Mapbuffer/mapbufferUmbrella (= 0.88.0-rc.4)
-    - ReactNativeDependencies
-  - React-Mapbuffer/mapbufferUmbrella (0.88.0-rc.4):
-    - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - ReactNativeDependencies
-  - React-microtasksnativemodule (0.88.0-rc.4):
+  - React-microtasksnativemodule (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsi
     - React-jsiexecutor
     - React-RCTFBReactNativeSpec
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-mutationobservernativemodule (0.88.0-rc.4):
+  - React-mutationobservernativemodule (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-Fabric
     - React-Fabric/bridging
     - React-Fabric/observers/mutation
@@ -1543,39 +1677,36 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-safe-area-context (5.9.1):
+  - react-native-safe-area-context (5.7.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
     - React-graphics
     - React-ImageManager
     - React-jsi
-    - react-native-safe-area-context/common (= 5.9.1)
-    - react-native-safe-area-context/fabric (= 5.9.1)
+    - react-native-safe-area-context/common (= 5.7.0)
+    - react-native-safe-area-context/fabric (= 5.7.0)
     - React-NativeModulesApple
     - React-RCTFabric
     - React-renderercss
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-safe-area-context/common (5.9.1):
+  - react-native-safe-area-context/common (5.7.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1588,17 +1719,16 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-safe-area-context/fabric (5.9.1):
+  - react-native-safe-area-context/fabric (5.7.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1612,12 +1742,12 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-NativeModulesApple (0.88.0-rc.4):
+  - React-NativeModulesApple (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-callinvoker
     - React-Core
     - React-Core-prebuilt
@@ -1628,51 +1758,39 @@ PODS:
     - React-jsinspector
     - React-jsinspectorcdp
     - React-runtimeexecutor
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - React-networking (0.88.0-rc.4):
+  - React-networking (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsinspectornetwork
     - React-jsinspectortracing
     - React-performancetimeline
     - React-timing
     - ReactNativeDependencies
-  - React-oscompat (0.88.0-rc.4):
-    - React-cxxstableapi
-  - React-perflogger (0.88.0-rc.4):
+  - React-oscompat (0.86.3)
+  - React-perflogger (0.86.3):
     - React-Core-prebuilt
     - ReactNativeDependencies
-  - React-performancecdpmetrics (0.88.0-rc.4):
+  - React-performancecdpmetrics (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-jsi
     - React-performancetimeline
     - React-runtimeexecutor
     - React-timing
     - ReactNativeDependencies
-  - React-performancetimeline (0.88.0-rc.4):
+  - React-performancetimeline (0.86.3):
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-featureflags
     - React-jsinspector
     - React-jsinspectortracing
     - React-perflogger
     - React-timing
     - ReactNativeDependencies
-  - React-RCTActionSheet (0.88.0-rc.4):
-    - React-Core/RCTActionSheetHeaders (= 0.88.0-rc.4)
-  - React-RCTAnimatedModuleProvider (0.88.0-rc.4):
-    - hermes-engine
-    - React-Core
-    - React-Core-prebuilt
-    - React-Fabric/animated
-    - React-featureflags
-    - ReactCommon
-    - ReactNativeDependencies
-    - Yoga
-  - React-RCTAnimation (0.88.0-rc.4):
+  - React-RCTActionSheet (0.86.3):
+    - React-Core/RCTActionSheetHeaders (= 0.86.3)
+  - React-RCTAnimation (0.86.3):
     - RCTTypeSafety
     - React-Core-prebuilt
     - React-Core/RCTAnimationHeaders
@@ -1683,7 +1801,7 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTAppDelegate (0.88.0-rc.4):
+  - React-RCTAppDelegate (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1698,11 +1816,9 @@ PODS:
     - React-hermes
     - React-jsitooling
     - React-NativeModulesApple
-    - React-RCTAnimatedModuleProvider
     - React-RCTFabric
     - React-RCTFBReactNativeSpec
     - React-RCTImage
-    - React-RCTLinking
     - React-RCTNetwork
     - React-RCTRuntime
     - React-rendererdebug
@@ -1713,7 +1829,7 @@ PODS:
     - React-utils
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTBlob (0.88.0-rc.4):
+  - React-RCTBlob (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-Core/RCTBlobHeaders
@@ -1726,28 +1842,54 @@ PODS:
     - React-RCTNetwork
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTFabric (0.88.0-rc.4):
+  - React-RCTFabric (0.86.3):
+    - hermes-engine
+    - RCTSwiftUIWrapper
+    - React-Core
     - React-Core-prebuilt
-  - React-RCTFBReactNativeSpec (0.88.0-rc.4):
+    - React-debug
+    - React-Fabric
+    - React-FabricComponents
+    - React-FabricImage
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsinspectortracing
+    - React-networking
+    - React-performancecdpmetrics
+    - React-performancetimeline
+    - React-RCTAnimation
+    - React-RCTFBReactNativeSpec
+    - React-RCTImage
+    - React-RCTText
+    - React-rendererconsistency
+    - React-renderercss
+    - React-rendererdebug
+    - React-runtimeexecutor
+    - React-runtimescheduler
+    - React-utils
+    - ReactNativeDependencies
+    - Yoga
+  - React-RCTFBReactNativeSpec (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-jsi
     - React-NativeModulesApple
-    - React-RCTFBReactNativeSpec/components (= 0.88.0-rc.4)
+    - React-RCTFBReactNativeSpec/components (= 0.86.3)
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTFBReactNativeSpec/components (0.88.0-rc.4):
+  - React-RCTFBReactNativeSpec/components (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -1759,7 +1901,7 @@ PODS:
     - ReactCommon
     - ReactNativeDependencies
     - Yoga
-  - React-RCTImage (0.88.0-rc.4):
+  - React-RCTImage (0.86.3):
     - RCTTypeSafety
     - React-Core-prebuilt
     - React-Core/RCTImageHeaders
@@ -1769,14 +1911,14 @@ PODS:
     - React-RCTNetwork
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTLinking (0.88.0-rc.4):
-    - React-Core/RCTLinkingHeaders (= 0.88.0-rc.4)
-    - React-jsi (= 0.88.0-rc.4)
+  - React-RCTLinking (0.86.3):
+    - React-Core/RCTLinkingHeaders (= 0.86.3)
+    - React-jsi (= 0.86.3)
     - React-NativeModulesApple
     - React-RCTFBReactNativeSpec
     - ReactCommon
-    - ReactCommon/turbomodule/core (= 0.88.0-rc.4)
-  - React-RCTNetwork (0.88.0-rc.4):
+    - ReactCommon/turbomodule/core (= 0.86.3)
+  - React-RCTNetwork (0.86.3):
     - RCTTypeSafety
     - React-Core-prebuilt
     - React-Core/RCTNetworkHeaders
@@ -1790,9 +1932,23 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTRuntime (0.88.0-rc.4):
+  - React-RCTRuntime (0.86.3):
+    - hermes-engine
+    - React-Core
     - React-Core-prebuilt
-  - React-RCTSettings (0.88.0-rc.4):
+    - React-debug
+    - React-jsi
+    - React-jsinspector
+    - React-jsinspectorcdp
+    - React-jsinspectortracing
+    - React-jsitooling
+    - React-RuntimeApple
+    - React-RuntimeCore
+    - React-runtimeexecutor
+    - React-RuntimeHermes
+    - React-utils
+    - ReactNativeDependencies
+  - React-RCTSettings (0.86.3):
     - RCTTypeSafety
     - React-Core-prebuilt
     - React-Core/RCTSettingsHeaders
@@ -1801,10 +1957,10 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon
     - ReactNativeDependencies
-  - React-RCTText (0.88.0-rc.4):
-    - React-Core/RCTTextHeaders (= 0.88.0-rc.4)
+  - React-RCTText (0.86.3):
+    - React-Core/RCTTextHeaders (= 0.86.3)
     - Yoga
-  - React-RCTVibration (0.88.0-rc.4):
+  - React-RCTVibration (0.86.3):
     - React-Core-prebuilt
     - React-Core/RCTVibrationHeaders
     - React-jsi
@@ -1812,40 +1968,21 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon
     - ReactNativeDependencies
-  - React-rendererconsistency (0.88.0-rc.4)
-  - React-renderercss (0.88.0-rc.4):
+  - React-rendererconsistency (0.86.3)
+  - React-renderercss (0.86.3):
     - React-debug
     - React-utils
-  - React-rendererdebug (0.88.0-rc.4):
+  - React-rendererdebug (0.86.3):
     - React-Core-prebuilt
     - React-debug
     - ReactNativeDependencies
-  - React-resizeobservernativemodule (0.88.0-rc.4):
-    - hermes-engine
-    - React-bridging
-    - React-Core-prebuilt
-    - React-cxxreact
-    - React-cxxstableapi
-    - React-Fabric
-    - React-Fabric/bridging
-    - React-Fabric/observers/resize
-    - React-graphics
-    - React-jsi
-    - React-jsiexecutor
-    - React-RCTFBReactNativeSpec
-    - React-runtimeexecutor
-    - React-runtimescheduler
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-    - Yoga
-  - React-RuntimeApple (0.88.0-rc.4):
+  - React-RuntimeApple (0.86.3):
     - hermes-engine
     - React-callinvoker
     - React-Core-prebuilt
     - React-Core/Default
     - React-CoreModules
     - React-cxxreact
-    - React-cxxstableapi
     - React-featureflags
     - React-jserrorhandler
     - React-jsi
@@ -1862,11 +1999,10 @@ PODS:
     - React-runtimescheduler
     - React-utils
     - ReactNativeDependencies
-  - React-RuntimeCore (0.88.0-rc.4):
+  - React-RuntimeCore (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-Fabric
     - React-featureflags
     - React-jserrorhandler
@@ -1879,17 +2015,16 @@ PODS:
     - React-runtimescheduler
     - React-utils
     - ReactNativeDependencies
-  - React-runtimeexecutor (0.88.0-rc.4):
+  - React-runtimeexecutor (0.86.3):
     - React-Core-prebuilt
     - React-debug
     - React-featureflags
-    - React-jsi (= 0.88.0-rc.4)
+    - React-jsi (= 0.86.3)
     - React-utils
     - ReactNativeDependencies
-  - React-RuntimeHermes (0.88.0-rc.4):
+  - React-RuntimeHermes (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-featureflags
     - React-hermes
     - React-jsi
@@ -1902,15 +2037,13 @@ PODS:
     - React-runtimeexecutor
     - React-utils
     - ReactNativeDependencies
-  - React-runtimescheduler (0.88.0-rc.4):
+  - React-runtimescheduler (0.86.3):
     - hermes-engine
     - React-callinvoker
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-debug
     - React-featureflags
-    - React-jserrorhandler
     - React-jsi
     - React-jsinspectortracing
     - React-performancetimeline
@@ -1920,20 +2053,15 @@ PODS:
     - React-timing
     - React-utils
     - ReactNativeDependencies
-  - React-timing (0.88.0-rc.4):
-    - React-cxxstableapi
+  - React-timing (0.86.3):
     - React-debug
-    - React-timing/timingUmbrella (= 0.88.0-rc.4)
-  - React-timing/timingUmbrella (0.88.0-rc.4):
-    - React-cxxstableapi
-    - React-debug
-  - React-utils (0.88.0-rc.4):
+  - React-utils (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-debug
-    - React-jsi (= 0.88.0-rc.4)
+    - React-jsi (= 0.86.3)
     - ReactNativeDependencies
-  - React-viewtransitionnativemodule (0.88.0-rc.4):
+  - React-viewtransitionnativemodule (0.86.3):
     - hermes-engine
     - React-Core-prebuilt
     - React-Fabric
@@ -1945,12 +2073,10 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - React-webperformancenativemodule (0.88.0-rc.4):
+  - React-webperformancenativemodule (0.86.3):
     - hermes-engine
-    - React-bridging
     - React-Core-prebuilt
     - React-cxxreact
-    - React-cxxstableapi
     - React-jsi
     - React-jsiexecutor
     - React-performancetimeline
@@ -1958,13 +2084,12 @@ PODS:
     - React-runtimeexecutor
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - ReactAppDependencyProvider (0.88.0-rc.4):
+  - ReactAppDependencyProvider (0.86.3):
     - ReactCodegen
-  - ReactCodegen (0.88.0-rc.4):
+  - ReactCodegen (0.86.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
     - React-debug
@@ -1978,43 +2103,52 @@ PODS:
     - React-RCTAppDelegate
     - React-rendererdebug
     - React-utils
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-  - ReactCommon (0.88.0-rc.4):
+  - ReactCommon (0.86.3):
     - React-Core-prebuilt
-    - ReactCommon/turbomodule (= 0.88.0-rc.4)
+    - ReactCommon/turbomodule (= 0.86.3)
     - ReactNativeDependencies
-  - ReactCommon/turbomodule (0.88.0-rc.4):
+  - ReactCommon/turbomodule (0.86.3):
     - hermes-engine
-    - React-callinvoker (= 0.88.0-rc.4)
+    - React-callinvoker (= 0.86.3)
     - React-Core-prebuilt
-    - React-jsi (= 0.88.0-rc.4)
-    - React-logger (= 0.88.0-rc.4)
-    - React-perflogger (= 0.88.0-rc.4)
-    - ReactCommon/turbomodule/core (= 0.88.0-rc.4)
+    - React-cxxreact (= 0.86.3)
+    - React-jsi (= 0.86.3)
+    - React-logger (= 0.86.3)
+    - React-perflogger (= 0.86.3)
+    - ReactCommon/turbomodule/bridging (= 0.86.3)
+    - ReactCommon/turbomodule/core (= 0.86.3)
     - ReactNativeDependencies
-  - ReactCommon/turbomodule/core (0.88.0-rc.4):
+  - ReactCommon/turbomodule/bridging (0.86.3):
     - hermes-engine
-    - React-bridging
-    - React-callinvoker (= 0.88.0-rc.4)
+    - React-callinvoker (= 0.86.3)
     - React-Core-prebuilt
-    - React-cxxreact (= 0.88.0-rc.4)
-    - React-debug (= 0.88.0-rc.4)
-    - React-featureflags (= 0.88.0-rc.4)
-    - React-jsi (= 0.88.0-rc.4)
-    - React-logger (= 0.88.0-rc.4)
-    - React-perflogger (= 0.88.0-rc.4)
-    - React-utils (= 0.88.0-rc.4)
+    - React-cxxreact (= 0.86.3)
+    - React-jsi (= 0.86.3)
+    - React-logger (= 0.86.3)
+    - React-perflogger (= 0.86.3)
     - ReactNativeDependencies
-  - ReactNativeDependencies (0.88.0-rc.4)
+  - ReactCommon/turbomodule/core (0.86.3):
+    - hermes-engine
+    - React-callinvoker (= 0.86.3)
+    - React-Core-prebuilt
+    - React-cxxreact (= 0.86.3)
+    - React-debug (= 0.86.3)
+    - React-featureflags (= 0.86.3)
+    - React-jsi (= 0.86.3)
+    - React-logger (= 0.86.3)
+    - React-perflogger (= 0.86.3)
+    - React-utils (= 0.86.3)
+    - ReactNativeDependencies
+  - ReactNativeDependencies (0.86.3)
   - RNCMaskedView (0.3.2):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2027,17 +2161,16 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNGestureHandler (3.2.1):
+  - RNGestureHandler (2.32.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2050,18 +2183,16 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNWorklets (>= 0.8.0)
     - Yoga
-  - RNReanimated (4.7.0):
+  - RNReanimated (4.5.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2075,21 +2206,20 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNReanimated/apple (= 4.7.0)
-    - RNReanimated/common (= 4.7.0)
-    - RNReanimated/view (= 4.7.0)
+    - RNReanimated/apple (= 4.5.1)
+    - RNReanimated/common (= 4.5.1)
+    - RNReanimated/view (= 4.5.1)
     - RNWorklets
     - Yoga
-  - RNReanimated/apple (4.7.0):
+  - RNReanimated/apple (4.5.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2103,18 +2233,17 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - RNWorklets
     - Yoga
-  - RNReanimated/common (4.7.0):
+  - RNReanimated/common (4.5.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2128,18 +2257,17 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - RNWorklets
     - Yoga
-  - RNReanimated/view (4.7.0):
+  - RNReanimated/view (4.5.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2153,18 +2281,17 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - RNWorklets
     - Yoga
-  - RNScreens (4.28.0):
+  - RNScreens (4.26.2):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2178,18 +2305,17 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNScreens/common (= 4.28.0)
+    - RNScreens/common (= 4.26.2)
     - Yoga
-  - RNScreens/common (4.28.0):
+  - RNScreens/common (4.26.2):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2203,17 +2329,16 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNWorklets (0.13.0):
+  - RNWorklets (0.10.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2227,19 +2352,18 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - RNWorklets/apple (= 0.13.0)
-    - RNWorklets/common (= 0.13.0)
+    - RNWorklets/apple (= 0.10.1)
+    - RNWorklets/common (= 0.10.1)
     - Yoga
-  - RNWorklets/apple (0.13.0):
+  - RNWorklets/apple (0.10.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2253,17 +2377,16 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNWorklets/common (0.13.0):
+  - RNWorklets/common (0.10.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
-    - React-bridging
     - React-Core
     - React-Core-prebuilt
-    - React-cxxstableapi
     - React-debug
     - React-Fabric
     - React-featureflags
@@ -2277,19 +2400,15 @@ PODS:
     - React-rendererdebug
     - React-utils
     - ReactCodegen
+    - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - SocketRocket (0.7.1):
-    - ReactNativeDependencies
   - WidgetStorage (1.0.0):
     - ExpoModulesCore
-  - Yoga (0.0.0):
-    - React-Core-prebuilt
+  - Yoga (0.0.0)
 
 DEPENDENCIES:
-  - boost (from `build/rndeps-facades/boost`)
-  - DoubleConversion (from `build/rndeps-facades/DoubleConversion`)
   - EXConstants (from `../node_modules/expo-constants/ios`)
   - EXJSONUtils (from `../node_modules/expo-json-utils/ios`)
   - EXManifests (from `../node_modules/expo-manifests/ios`)
@@ -2316,29 +2435,23 @@ DEPENDENCIES:
   - ExpoSplashScreen (from `../node_modules/expo-splash-screen/ios`)
   - ExpoSymbols (from `../node_modules/expo-symbols/ios`)
   - ExpoSystemUI (from `../node_modules/expo-system-ui/ios`)
-  - "ExpoUI (from `../node_modules/@expo/ui/ios/ExpoUI.podspec`)"
+  - "ExpoUI (from `../node_modules/@expo/ui/ios`)"
   - ExpoWebBrowser (from `../node_modules/expo-web-browser/ios`)
   - EXUpdatesInterface (from `../node_modules/expo-updates-interface/ios`)
-  - fast_float (from `build/rndeps-facades/fast_float`)
-  - FBLazyVector (from `build/rncore-facades/FBLazyVector`)
-  - fmt (from `build/rndeps-facades/fmt`)
-  - glog (from `build/rndeps-facades/glog`)
+  - FBLazyVector (from `../node_modules/react-native/Libraries/FBLazyVector`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
-  - RCT-Folly (from `build/rndeps-facades/RCT-Folly`)
-  - RCTDeprecation (from `build/rncore-facades/RCTDeprecation`)
-  - RCTRequired (from `build/rncore-facades/RCTRequired`)
+  - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
+  - RCTRequired (from `../node_modules/react-native/Libraries/Required`)
   - RCTSwiftUI (from `../node_modules/react-native/ReactApple/RCTSwiftUI`)
   - RCTSwiftUIWrapper (from `../node_modules/react-native/ReactApple/RCTSwiftUIWrapper`)
   - RCTTypeSafety (from `../node_modules/react-native/Libraries/TypeSafety`)
   - React (from `../node_modules/react-native/`)
-  - React-bridging (from `../node_modules/react-native/ReactCommon/react/bridging`)
   - React-callinvoker (from `../node_modules/react-native/ReactCommon/callinvoker`)
-  - React-Core (from `build/rncore-facades/React-Core`)
+  - React-Core (from `../node_modules/react-native/`)
   - React-Core-prebuilt (from `../node_modules/react-native/React-Core-prebuilt.podspec`)
-  - React-Core/RCTWebSocket (from `build/rncore-facades/React-Core`)
+  - React-Core/RCTWebSocket (from `../node_modules/react-native/`)
   - React-CoreModules (from `../node_modules/react-native/React/CoreModules`)
   - React-cxxreact (from `../node_modules/react-native/ReactCommon/cxxreact`)
-  - React-cxxstableapi (from `../node_modules/react-native/ReactCommon/react/cxxstableapi`)
   - React-debug (from `../node_modules/react-native/ReactCommon/react/debug`)
   - React-defaultsnativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/defaults`)
   - React-domnativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/dom`)
@@ -2373,23 +2486,21 @@ DEPENDENCIES:
   - React-performancecdpmetrics (from `../node_modules/react-native/ReactCommon/react/performance/cdpmetrics`)
   - React-performancetimeline (from `../node_modules/react-native/ReactCommon/react/performance/timeline`)
   - React-RCTActionSheet (from `../node_modules/react-native/Libraries/ActionSheetIOS`)
-  - React-RCTAnimatedModuleProvider (from `../node_modules/react-native/ReactApple/RCTAnimatedModuleProvider`)
   - React-RCTAnimation (from `../node_modules/react-native/Libraries/NativeAnimation`)
   - React-RCTAppDelegate (from `../node_modules/react-native/Libraries/AppDelegate`)
   - React-RCTBlob (from `../node_modules/react-native/Libraries/Blob`)
-  - React-RCTFabric (from `build/rncore-facades/React-RCTFabric`)
+  - React-RCTFabric (from `../node_modules/react-native/React`)
   - React-RCTFBReactNativeSpec (from `../node_modules/react-native/React`)
   - React-RCTImage (from `../node_modules/react-native/Libraries/Image`)
   - React-RCTLinking (from `../node_modules/react-native/Libraries/LinkingIOS`)
   - React-RCTNetwork (from `../node_modules/react-native/Libraries/Network`)
-  - React-RCTRuntime (from `build/rncore-facades/React-RCTRuntime`)
+  - React-RCTRuntime (from `../node_modules/react-native/React/Runtime`)
   - React-RCTSettings (from `../node_modules/react-native/Libraries/Settings`)
   - React-RCTText (from `../node_modules/react-native/Libraries/Text`)
   - React-RCTVibration (from `../node_modules/react-native/Libraries/Vibration`)
   - React-rendererconsistency (from `../node_modules/react-native/ReactCommon/react/renderer/consistency`)
   - React-renderercss (from `../node_modules/react-native/ReactCommon/react/renderer/css`)
   - React-rendererdebug (from `../node_modules/react-native/ReactCommon/react/renderer/debug`)
-  - React-resizeobservernativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/resizeobserver`)
   - React-RuntimeApple (from `../node_modules/react-native/ReactCommon/react/runtime/platform/ios`)
   - React-RuntimeCore (from `../node_modules/react-native/ReactCommon/react/runtime`)
   - React-runtimeexecutor (from `../node_modules/react-native/ReactCommon/runtimeexecutor`)
@@ -2408,15 +2519,10 @@ DEPENDENCIES:
   - RNReanimated (from `../node_modules/react-native-reanimated`)
   - RNScreens (from `../node_modules/react-native-screens`)
   - RNWorklets (from `../node_modules/react-native-worklets`)
-  - SocketRocket (from `build/rndeps-facades/SocketRocket`)
   - WidgetStorage (from `../modules/widget-storage/ios`)
-  - Yoga (from `build/rncore-facades/Yoga`)
+  - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
 EXTERNAL SOURCES:
-  boost:
-    :path: build/rndeps-facades/boost
-  DoubleConversion:
-    :path: build/rndeps-facades/DoubleConversion
   EXConstants:
     :path: "../node_modules/expo-constants/ios"
   EXJSONUtils:
@@ -2470,28 +2576,20 @@ EXTERNAL SOURCES:
   ExpoSystemUI:
     :path: "../node_modules/expo-system-ui/ios"
   ExpoUI:
-    :podspec: "../node_modules/@expo/ui/ios/ExpoUI.podspec"
+    :path: "../node_modules/@expo/ui/ios"
   ExpoWebBrowser:
     :path: "../node_modules/expo-web-browser/ios"
   EXUpdatesInterface:
     :path: "../node_modules/expo-updates-interface/ios"
-  fast_float:
-    :path: build/rndeps-facades/fast_float
   FBLazyVector:
-    :path: build/rncore-facades/FBLazyVector
-  fmt:
-    :path: build/rndeps-facades/fmt
-  glog:
-    :path: build/rndeps-facades/glog
+    :path: "../node_modules/react-native/Libraries/FBLazyVector"
   hermes-engine:
     :podspec: "../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec"
-    :tag: hermes-v260318099.0.2
-  RCT-Folly:
-    :path: build/rndeps-facades/RCT-Folly
+    :tag: hermes-v250829098.0.17
   RCTDeprecation:
-    :path: build/rncore-facades/RCTDeprecation
+    :path: "../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation"
   RCTRequired:
-    :path: build/rncore-facades/RCTRequired
+    :path: "../node_modules/react-native/Libraries/Required"
   RCTSwiftUI:
     :path: "../node_modules/react-native/ReactApple/RCTSwiftUI"
   RCTSwiftUIWrapper:
@@ -2500,20 +2598,16 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/Libraries/TypeSafety"
   React:
     :path: "../node_modules/react-native/"
-  React-bridging:
-    :path: "../node_modules/react-native/ReactCommon/react/bridging"
   React-callinvoker:
     :path: "../node_modules/react-native/ReactCommon/callinvoker"
   React-Core:
-    :path: build/rncore-facades/React-Core
+    :path: "../node_modules/react-native/"
   React-Core-prebuilt:
     :podspec: "../node_modules/react-native/React-Core-prebuilt.podspec"
   React-CoreModules:
     :path: "../node_modules/react-native/React/CoreModules"
   React-cxxreact:
     :path: "../node_modules/react-native/ReactCommon/cxxreact"
-  React-cxxstableapi:
-    :path: "../node_modules/react-native/ReactCommon/react/cxxstableapi"
   React-debug:
     :path: "../node_modules/react-native/ReactCommon/react/debug"
   React-defaultsnativemodule:
@@ -2582,8 +2676,6 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/react/performance/timeline"
   React-RCTActionSheet:
     :path: "../node_modules/react-native/Libraries/ActionSheetIOS"
-  React-RCTAnimatedModuleProvider:
-    :path: "../node_modules/react-native/ReactApple/RCTAnimatedModuleProvider"
   React-RCTAnimation:
     :path: "../node_modules/react-native/Libraries/NativeAnimation"
   React-RCTAppDelegate:
@@ -2591,7 +2683,7 @@ EXTERNAL SOURCES:
   React-RCTBlob:
     :path: "../node_modules/react-native/Libraries/Blob"
   React-RCTFabric:
-    :path: build/rncore-facades/React-RCTFabric
+    :path: "../node_modules/react-native/React"
   React-RCTFBReactNativeSpec:
     :path: "../node_modules/react-native/React"
   React-RCTImage:
@@ -2601,7 +2693,7 @@ EXTERNAL SOURCES:
   React-RCTNetwork:
     :path: "../node_modules/react-native/Libraries/Network"
   React-RCTRuntime:
-    :path: build/rncore-facades/React-RCTRuntime
+    :path: "../node_modules/react-native/React/Runtime"
   React-RCTSettings:
     :path: "../node_modules/react-native/Libraries/Settings"
   React-RCTText:
@@ -2614,8 +2706,6 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/react/renderer/css"
   React-rendererdebug:
     :path: "../node_modules/react-native/ReactCommon/react/renderer/debug"
-  React-resizeobservernativemodule:
-    :path: "../node_modules/react-native/ReactCommon/react/nativemodule/resizeobserver"
   React-RuntimeApple:
     :path: "../node_modules/react-native/ReactCommon/react/runtime/platform/ios"
   React-RuntimeCore:
@@ -2652,136 +2742,123 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native-screens"
   RNWorklets:
     :path: "../node_modules/react-native-worklets"
-  SocketRocket:
-    :path: build/rndeps-facades/SocketRocket
   WidgetStorage:
     :path: "../modules/widget-storage/ios"
   Yoga:
-    :path: build/rncore-facades/Yoga
+    :path: "../node_modules/react-native/ReactCommon/yoga"
 
 SPEC CHECKSUMS:
-  boost: 8502bfdc46e2804408af2e163049ece181009af4
-  DoubleConversion: 501a575c40c0b50c89685762dd3e415e6bb26fb0
-  EXConstants: 2b69884107c14643fd38269bc638c8f9666ce569
-  EXJSONUtils: d59bf6b18639752631a81818559b2675a46f99e2
-  EXManifests: b0b83ad894166f7e080b18814c5e73aed46e366e
-  Expo: 0e5459d72ef40fda37def1da9dbdcd9aca417ddc
-  expo-dev-client: fc02b0e27e863314d0801b4653fa519e986f8580
-  expo-dev-launcher: bb98fe47b7e4011d0726eb53e2d7de45f84ea70d
-  expo-dev-menu: 467097ec7bcafceb0fd2d32328bc6315a0ed6ba9
-  expo-dev-menu-interface: d304e400271187edf1534704a4a05dcc140076e2
-  ExpoAsset: c13f20a5756562af121a753c86a04ea75c743c3f
-  ExpoDevice: 77a9816436a09a0bfc00f5ace649c6ccb219b96d
-  ExpoDomWebView: b2a6d681b9d34c23b1f584321386ca8da1d36afb
-  ExpoFileSystem: c322d8ff7899a254c6070246d84cec5c68a67925
-  ExpoFont: 72d74c435323df4adb397ebac7a2c3cc8c153be2
-  ExpoGlassEffect: 1542f6b1b15b4e41eca504e2c3914bf4f4c05187
-  ExpoImage: 317556c5034d912699aa104e031804ced5bc37d2
-  ExpoKeepAwake: fd18a5d233329013c578030ad399d8e10b252b5f
-  ExpoLinking: 0cb7939089a824c388a3408261d1b7bad122e548
-  ExpoLogBox: 14c42e5429c85e1e2acfb9316b4e821db8e40d42
-  ExpoModulesCore: 4f5e6894502074605affe9eb17449bc820f3956b
-  ExpoModulesJSI: a5655ad41e16d3fbf80c75aa8f9021025b70c987
-  ExpoModulesWorklets: d78f0e08bac57626302d9163f798461631f0d3bf
-  ExpoModulesWorkletsAdapter: cfb0e87b6684dc79857c292de6c9e06aa2cda18f
-  ExpoRouter: cca9b741dd3514e68b9321487a3750a012bb34fe
-  ExpoSplashScreen: 1ed74857b655ec0340fd99b6af4c9d0c5752ec1d
-  ExpoSymbols: 1260e741b35b6fd105942779895418db306645c8
-  ExpoSystemUI: 178801ed9118232ba377f387a5b6a277c75cecd8
-  ExpoUI: 3c9e976a387cc0e07d3312d16e877f605ee51b45
-  ExpoWebBrowser: 2999ed3f2ee8c06985cb37b4ac566328ca0e4c7a
-  EXUpdatesInterface: 1c6a522d0eb0485f4de3fa55d0316288763b3f10
-  fast_float: 7c925d1cebf8328d4018d061f49377e9f887e3b4
-  FBLazyVector: 0cda95e224d41048500089537a4dd97600bf717a
-  fmt: ba0886e864ebb21d14c98b2e12e164b8002f5b93
-  glog: 3cf7cb46f743c4bc758ae3e6d9c15bd1b4cfd6d4
-  hermes-engine: a1158910bb7e300b9e3d2f1e2d433f817ec1a4b5
-  RCT-Folly: 82921e585c0400eda46fac1068297aa9dfb035e4
-  RCTDeprecation: 34932fe5594d4046eda2f1c5edd412b1e74514d1
-  RCTRequired: d51814d267df54952e30d02cb6c9523720d8bcf3
-  RCTSwiftUI: 10884528f5594427f465e589481183d925cbba6e
-  RCTSwiftUIWrapper: 4876e3c086d591e1ac77302c079b4b13a1837feb
-  RCTTypeSafety: 0989968061821eb6057330129feff222d5c3b02d
-  React: bec1c8775e9ad1059938a7d1b871d8b9625ce123
-  React-bridging: 5a7946fb0ddb83b2aa599dd77ac5a9e2a9eade59
-  React-callinvoker: 46d2719a212dafbb85e145f47ae8914bbde7bbc8
-  React-Core: 55c8dc05bdb7a88bd1b3e2165f1b561bba59bc01
-  React-Core-prebuilt: ea766d518f507b43ed19bdaaf850c6088b987ade
-  React-CoreModules: 820875df2084ca3f6e83d5594f445b728aaec917
-  React-cxxreact: cdd431181a8422503638ee6705a446977b4062f6
-  React-cxxstableapi: 118e96cfd4bdf08caf89103323746c51c99fe1b4
-  React-debug: bd143b7b596441144dca59a0c4d0d6c2e22ef302
-  React-defaultsnativemodule: c6c2bd0e52102aa96aa367a8a0f3600c3423887d
-  React-domnativemodule: 6e6a52e13401cdb431fb9bf413eaf1f65f23fcff
-  React-Fabric: 79e1fa2d3f9baedb81e42ec5b9a8830768483310
-  React-FabricComponents: 9485d0e5fb85e7117ced773cb01c76c650d6fb01
-  React-FabricImage: 022c0b14a3986e61974a2c0db9f4659e2cd3e09e
-  React-featureflags: 4e9d4c9759fdda7cce58f2749995909f918ec3dd
-  React-featureflagsnativemodule: 68277d499c6b40c1be5450e0b74da3db721b46de
-  React-graphics: 34f3a4cd5ab49c5a59313a8f781d166075d2ad74
-  React-hermes: 6e034541d88387d51a8192d102bc50b95b19bf36
-  React-idlecallbacksnativemodule: 3dcc05aa240c9400ac46cfbb372a6b5bb9442b00
-  React-ImageManager: de8be849e4b07b4182efd6278394cf508e0e233f
-  React-intersectionobservernativemodule: c20de689a92a416eeecc685c90ee7382c508da42
-  React-jserrorhandler: a0c3d1c129c0d771f0318d44f518082cc5829818
-  React-jsi: a8ea7911559fa084a80c702eda9319099090d239
-  React-jsiexecutor: 20a817ab071962b97c062515529d7ffaa6aaee1d
-  React-jsinspector: 89bd1b774e0757de503ad3c7e7e5a8532726830a
-  React-jsinspectorcdp: 35b0215fb502beb9adceeff8df8e6f1f32fce029
-  React-jsinspectornetwork: db86f684bbda56aab6feed53a4c4aea988a7abc8
-  React-jsinspectortracing: a0cb2ffc4641fc8389c9bfaad2eb69eb3468d946
-  React-jsitooling: 25af47815d709a5a3b8fc8ff52fc5052e158a9d9
-  React-jsitracing: 52cb5d64af6bf0635675b0fc12f807802faa31ea
-  React-logger: 27f19fb2cc349b91f7ad7fa4e1ee04a1cb8afdf0
-  React-Mapbuffer: ede4d468f8e96c2f64d0799c0943bc457e0edcbe
-  React-microtasksnativemodule: 22898f9ad04d15ee5620e520268837172744ad60
-  React-mutationobservernativemodule: 5d1ce37ce2136a8aadb35a9356dddc902f559bf5
-  react-native-safe-area-context: 949375a80dca43886b96574e6c97a0c5b37a479c
-  React-NativeModulesApple: 863f27eedc512edfaa5cb671b86249e90d86e511
-  React-networking: 8700a753d02a837eee0c7538b5ce05037f5ab20f
-  React-oscompat: 11b36b8fef62e35da18923a9b46ae1945d35d732
-  React-perflogger: aeed93c1dc5e0b70767f84ab08f9376a0fa6edcb
-  React-performancecdpmetrics: 7718410d6159dc9b8843cb964a4f03f670cb8b31
-  React-performancetimeline: d5889928495ba172f715fd13b1031e52108b73b5
-  React-RCTActionSheet: ac5a880e53b471d215be3a139ec79829821d4a24
-  React-RCTAnimatedModuleProvider: c996de7f49726d0721b8111994be81f837476e3c
-  React-RCTAnimation: 5459f216b2b9e1c3b0e94f858eeccdece85dcb5e
-  React-RCTAppDelegate: 97f2b469e61c4ec9151d20414dd732cecd40c8d7
-  React-RCTBlob: 3064eaf43f8121ea1d11e383b9c13dd43b30a49c
-  React-RCTFabric: d0a9a612bdf0bcc4d30e751901c4e96605560adb
-  React-RCTFBReactNativeSpec: 97aa9e9dc21275c017997ea41883c0a58d734c2f
-  React-RCTImage: 903a949f6b12b7a7f94f4eebd607e56fda3d843d
-  React-RCTLinking: 6d8d07225f6f02dd38cf3198fda23319e6a1edb9
-  React-RCTNetwork: 8ceb52d58af9b719716540a53a77536d7400bf09
-  React-RCTRuntime: 464d8e226c1f38ae8f18ea827589c3838eaa004f
-  React-RCTSettings: 8242ef2c2f95257433ca52d2b193b4652258fa57
-  React-RCTText: e22902a7716ee35b9fe77ba68a820c2169bf6f9d
-  React-RCTVibration: 3f7b01239ff0b7d437b6bc7e5b256f5d67df543d
-  React-rendererconsistency: 95030ad40e9889f9ad29b2d5f617fc70778ef568
-  React-renderercss: 8c09c85d9d32ba2112c43a651c77e450369cddd9
-  React-rendererdebug: 7d7654a0f8cc244b3fdc9019090cdc85472110a5
-  React-resizeobservernativemodule: b781629187757d6fe1990f825828887c4229d6d6
-  React-RuntimeApple: f97db268e1c8c5030ea63c31185438a8f378bcd1
-  React-RuntimeCore: 94d9358a05da1b102b499d11caeb2eb75727bcb4
-  React-runtimeexecutor: 1ce9843c18c6f07d50e80be07e44eecf091b065b
-  React-RuntimeHermes: 67a75220a74e4be72d773369329e09a83a7fd1f4
-  React-runtimescheduler: 846d12aed29aed01a95f09432062a08c9c4ddf5d
-  React-timing: 2a92c9fb44b7f831348e87831b278a2233d6c7c0
-  React-utils: 43123e6a07251c9c094df7bea9753157f2b50577
-  React-viewtransitionnativemodule: ee02e0e5b7c9e3dd7561dde79bc8e1999339861b
-  React-webperformancenativemodule: 3d7d303f49881a08d603bd3edfdfe76393462bc7
-  ReactAppDependencyProvider: 47129a082ee412288c084230ebbced7636dacd60
-  ReactCodegen: d6cab6b3f93848f488e58f1ea737fe429c2ce52c
-  ReactCommon: 61e7966ffec3c6f0d6307d7abea7cbd1ca42fb1d
-  ReactNativeDependencies: 8c0b5e77321719cf664fd5c31c3d463055566dab
-  RNCMaskedView: 89bb912716973f9715102cfe932f3ca6793b21f9
-  RNGestureHandler: a058d61dbca64a49d427d056768d9ac8815f5feb
-  RNReanimated: 90f0bd8f7ee9856e7f47fcff15d081635610beec
-  RNScreens: 32dd8c0f766a060cb135f303d6f45f4b421ca14d
-  RNWorklets: 488806637a21eb17812a48dadca7cb8c698c8cfd
-  SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
+  EXConstants: e59c28e02833575201660b07e9d5b1efd49bfc0f
+  EXJSONUtils: a49e3ef80dff762108e5690c7b2f360675dcf7f6
+  EXManifests: 4c53b2602e03ccf44d0b4ff9c5d655b2c5acba3f
+  Expo: 14faa34b41593fdbf69a1163e42980f83297e325
+  expo-dev-client: 7b10241fe506462dc54bd2309d7b031d60d605ff
+  expo-dev-launcher: 87cf3dbcddc05ac44a0c7a3dbb7cf5c086b46d9a
+  expo-dev-menu: 2a137ba2a0f2ea1f67ef99259c29068da093a370
+  expo-dev-menu-interface: 7a59e803916fbfd1b96c75ff91ea8dddac7e722f
+  ExpoAsset: 3850e1c49906b04d12a8db94a20e4e501ec3ee37
+  ExpoDevice: 5c638e530304a51992263ab5c1cab726f992b9dc
+  ExpoDomWebView: beaec034e51bd028428b98bb1f2633ab79c6d095
+  ExpoFileSystem: 28778f942725170102f7c6cf4dee05a526ddacd0
+  ExpoFont: f8198a952ba2ff53c9b393b5269ea435f232cfc3
+  ExpoGlassEffect: 8eb4bd2743a1de43d46bea44b7ddeaf956803b9a
+  ExpoImage: abe60c6c68d08d837b2c51fb9e8b6c6e320b9125
+  ExpoKeepAwake: 72af0b3be3615e59bc819d26061ff4e06b155ee0
+  ExpoLinking: 5c609b3f92582a1825bcd6ace633129b11fcaf5d
+  ExpoLogBox: 1e498d9b63edb2895cacad690bd1848c0546cf01
+  ExpoModulesCore: eddcff7b0f292f3ffccbb237fc17877fefe4885d
+  ExpoModulesJSI: ded9f4c72f35fc9400ad85506a94acdd87b2b23b
+  ExpoModulesWorklets: a3021e8f3b01c5f9b989ce625782cd296eaaf68f
+  ExpoModulesWorkletsAdapter: 718164ff618f6245d9b18479dd46af9210eadc6d
+  ExpoRouter: 324aa2e227c7adec909b5dbbc87dfed727bad9f6
+  ExpoSplashScreen: ae1b03f681fff2ce4e7658d7ff241e81eafdd678
+  ExpoSymbols: 37a3a6e5847edb08b83a5ee04d3b46525e205f00
+  ExpoSystemUI: 05ee8d4aaba1b6af330f3621e19b39ff9f21e718
+  ExpoUI: 162ba2d970e9fba2d53d819945c41ed6b529a73f
+  ExpoWebBrowser: a4d7c382116fbe33c1ec7f60293f02b7e97042e4
+  EXUpdatesInterface: 4c96533f11c8cefe879bd506564cc2d537f56804
+  FBLazyVector: 2138c6c2ab66c31bf5754dc18097fbc498a49c7f
+  hermes-engine: 63c5db7d529c36335fada6582fd293ae2a105d77
+  RCTDeprecation: 96f68ebf33f8762466b01d57d6e873c4f30efb07
+  RCTRequired: 166eed8ad6d8440e73e56d09a9090366609823d2
+  RCTSwiftUI: e818198d11928a78c2b2afe281d072171dab617f
+  RCTSwiftUIWrapper: b9457f8613a1d0c8146c08844a04154702ff8809
+  RCTTypeSafety: efc19e6b92931abf0b68b064212323a258a5f019
+  React: 52dce66f71097ed7a4968673d95eeb8095ded74e
+  React-callinvoker: afa0525ab27f4ffbb4c377f855fe9368edb099bc
+  React-Core: fdb67992e049f2526ade3e258c21b8404e7943a3
+  React-Core-prebuilt: 9abc518a8aa7aa4fa3bbbe52bc825bcd9fb3c3ce
+  React-CoreModules: 456d91152aa283ddc6ae8abfcec3292af88912f6
+  React-cxxreact: 73a20c0dde5ec221f98d5e4da0e71349ab48353d
+  React-debug: d06757ac6c78b84af0c31e513a83662d6b8d0ac7
+  React-defaultsnativemodule: ad832e8ce045ef01ea586834b1732c3d4d4d5d86
+  React-domnativemodule: 7d1bd200df2d58c2f61d416cf16838c0c9fbb06c
+  React-Fabric: 363e0524d0724a17afbcba653da4f3398f41236e
+  React-FabricComponents: d41c87cd39ccf6c4c1df7f726ced22db1f90f072
+  React-FabricImage: b4fb0ebc0a2e6fabfd8de8b3fa441331bda99403
+  React-featureflags: 1c88b4566806604500a8a9fdf9ad0108c2e9d541
+  React-featureflagsnativemodule: dab00693f49c6629f186dedcc3cdaeadd094972f
+  React-graphics: 991a75fa954a20d0297580dc7fd4e365982cef3b
+  React-hermes: 65cfbf62d8d31c1e69f3556ff6836a2890cf4a62
+  React-idlecallbacksnativemodule: 492f6da9e5a2fa37e2ac0c3a7447302a342d42c2
+  React-ImageManager: 02effe13f7b0ca3a7282ee364a8691cd789b9726
+  React-intersectionobservernativemodule: 91b54a39a2e7187b9caf62e8b7310aa2d0026679
+  React-jserrorhandler: 91985482e35b0b102febda42168ee71946db9958
+  React-jsi: 69052b2d1958c9069a143f1637f382b933917b43
+  React-jsiexecutor: b9b98ea432f58ee2899a60204f090d0bc8d48313
+  React-jsinspector: 75119552df2413c48d33e9f0a72836b30c1ccb14
+  React-jsinspectorcdp: 8e65995e9083f7bce0839d3169f6f2d304049e2e
+  React-jsinspectornetwork: 7e8375e27430cc7694c52fb904db2b9118194480
+  React-jsinspectortracing: 643bd9d6f9dc64ea9b28b0e915b4fb0b9b0b1b90
+  React-jsitooling: b7ec4b982dfc62f744587deeb1948b983f9edaa4
+  React-jsitracing: 8d2f0c8d6d81324606b6d55b946cb443a0c5a425
+  React-logger: b9bf04943233973fece220497f0784eaad409b3a
+  React-Mapbuffer: 3c805ea54675b00ef1755f23b3c1fccf34962b93
+  React-microtasksnativemodule: 97a771dbbb4315c71579995b53e4e3e351a99d89
+  React-mutationobservernativemodule: 530bff1bba9511a5133e3cf8170e3b2c0df49e89
+  react-native-safe-area-context: 6b4966397ada0f7dd481e4486a2ef936834861a1
+  React-NativeModulesApple: 2b658272ca69df0694cf5d54f9510aa7c33977bc
+  React-networking: 6be0b80e18e710dd30e77b04838ec46666a7bb78
+  React-oscompat: cea7c66df8076bd97e95885d7f584b86afffde41
+  React-perflogger: 9110ba33a4aa70c708e9d50aeca040e6f2aefaf7
+  React-performancecdpmetrics: d9c07c4855c5a975cc7abc482fcb086e8a87abd1
+  React-performancetimeline: 336af57802d9cdb4ac079774007677031c891fe0
+  React-RCTActionSheet: aeb20277150454e9020517c6a2cb70410d4856d9
+  React-RCTAnimation: 8453deeb01d0f284202c9670b5f7d827575b4967
+  React-RCTAppDelegate: 5e9c748cc138decd9045683d8987700d824a99ff
+  React-RCTBlob: e6c01cae3eeb7e63a55b12f72b7dfcfd8236b4b2
+  React-RCTFabric: deab07276af1b74b0b8d0772a9a58cac15785312
+  React-RCTFBReactNativeSpec: 83d67909e5c67b460bec8851d8413a8ce1ecc6b2
+  React-RCTImage: ec8488bc119d7e5d3209f85be3ebda7e4a937c61
+  React-RCTLinking: b6ff56c2f206127d49d338262418c097ea306ad0
+  React-RCTNetwork: 08d71b365278511a9bb07885b4a54bdc510d99bf
+  React-RCTRuntime: 634c58094cc601bc2a63ef38b2389cf81143fbcb
+  React-RCTSettings: 372551bc9f30d26890f5c5fd569dcd15243c656c
+  React-RCTText: 62cff7e93aeb3c06e3634f1c59984e8c5322b542
+  React-RCTVibration: 2e8c1630ae80c092f437db9638a03715f616ac03
+  React-rendererconsistency: e8b244c284931cac80a30ce754d77f6c64e528f9
+  React-renderercss: 97791244f7ff7a2a060d07acbf240261d4a0519c
+  React-rendererdebug: 9d023ca26ed3daf60e7b7615729bb7ba6027a96a
+  React-RuntimeApple: 2daf515379135ccd5e3af5306c90f7827428f4ca
+  React-RuntimeCore: 637867058de3e0ae7f1ef2653cd0e01c4c850d71
+  React-runtimeexecutor: a5cdf5961ec221a40e6612f35bd1e23f84fd9702
+  React-RuntimeHermes: 390a5605857f207c8261c75fd4a296ead9aeee0f
+  React-runtimescheduler: 1be91f9ec0417bb69bd8dfabbe11b07147b24538
+  React-timing: bbb861d02c9bcee3e9c08c51a38f59d27c0904ce
+  React-utils: 28c555b582a9607a938cc0f47b5a7600db42393a
+  React-viewtransitionnativemodule: 3977270cf367fd1562221047e2358a26da174f2d
+  React-webperformancenativemodule: fb203d77856165582e519855fc13773a2855f9a6
+  ReactAppDependencyProvider: bb350d1333fd459c1aabe782088419a9b8894d3a
+  ReactCodegen: 828f54f35f2bc4ee3f39345144ff0ec22c9535c2
+  ReactCommon: 02f6a489d5eb4ab79d7deba5cd4434e0ba351a07
+  ReactNativeDependencies: 6738e602b46fd24aa453cd58267ec3bb8bf29d27
+  RNCMaskedView: eb2b2e538afa907f05a5848a1a1ac26092e6fec9
+  RNGestureHandler: 92172e79df6e88e0e93b6341f9dcd8b5a02746ba
+  RNReanimated: fcf6a8cdd698fb09a811a8d6c5bcfe36575d965d
+  RNScreens: c1a06fd73d0581a2a28a160577be393f579662b9
+  RNWorklets: 43af89f696342f91118a2f1f3a879056e2f47331
   WidgetStorage: 985159da0ab465c65f26ca1cebdaba7a01386f01
-  Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
+  Yoga: 18b74b3ade30bebc1904004dfaceae1dd02a330a
 
 PODFILE CHECKSUM: 8a57eacd225a6a7e4f43481d1ac8883c6e7c1116
 
