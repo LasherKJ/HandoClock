@@ -41,7 +41,7 @@ export function HourHand({
     const interval = setInterval(update, 1000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [timeZone]);
 
   return (
     <View style={styles.container}>
